@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <style>
+       body{
+          display:flex;
+          flex-direction:row;
+          justify-content: center;
+          background-color: aqua;
+        }
+        div{
+          padding:20px;
+          line-height: 50px;
+        }
+        input{
+          border-radius: 8px;
+          padding:10px;
+        }
+        button{
+          border-radius: 8px;
+          padding:5px  10px;
+        }
+        p{
+          font-family: sans-serif;
+          color: firebrick;
+          font-weight: 700;
+          
+        }
+      @media  (max-width:800px){
+        body{
+          display:flex;
+          flex-direction:row;
+          justify-content: center;
+          background-color: aqua;
+        }
+        div{
+          padding:20px;
+          line-height: 50px;
+        }
+        input{
+          border-radius: 8px;
+          padding:10px;
+        }
+        button{
+          border-radius: 8px;
+          padding:5px  10px;
+        }
+        p{
+          font-family: sans-serif;
+          color: firebrick;
+          font-weight: 700;
+        }
+      }
+    </style>
+</head>
+<body>
+    <div>
+      <h1>Geuss the  number</h1>
+      
+      <input type="text" id="geuss"><br>
+    <button onclick="geuss()"  style="background-color: black;">Verifie</button>
+    <button onclick="resert()"  style="background-color: black;">Resert</button>
+    <p id="p"></p>
+    </div>
+    <script>
+     
+      let geuss= ()=>{
+        var a=Number(document.getElementById('geuss').value);
+        
+        if(a>b){
+          document.getElementById('p').textContent='le nombre est plus grand'
+      }
+      else if(a<b){
+          document.getElementById('p').textContent='le nombre est plus petit'
+      }
+      else if(a===b){
+        alert('felicitaion, tu gagnes')
+      }
+      else if (isNaN(a)){
+        document.getElementById('p').textContent='le nombre invalid'
+      }
+      
+    }
+     var b=Math.floor(Math.random() * 100);
+    let resert=  () =>{
+        var B=Math.floor(Math.random() * 100);
+        b=B
+        document.getElementById('geuss').value=''
+      }
+    </script>
+</body>
+</html>
